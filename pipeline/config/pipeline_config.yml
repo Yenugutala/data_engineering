@@ -1,0 +1,21 @@
+pipeline:
+  name: "ecommerce_medallion"
+  version: "1.0"
+
+storage:
+  base_path: "./pipeline/output"
+  bronze_path: "./pipeline/output/bronze"
+  silver_path: "./pipeline/output/silver"
+  gold_path: "./pipeline/output/gold"
+
+spark:
+  app_name: "EcommerceMedallionPipeline"
+  master: "local[*]"
+  config:
+    spark.sql.extensions: "io.delta.sql.DeltaSparkSessionExtension"
+    spark.sql.catalog.spark_catalog: "org.apache.spark.sql.delta.catalog.DeltaCatalog"
+    spark.databricks.delta.retentionDurationCheck.enabled: "false"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

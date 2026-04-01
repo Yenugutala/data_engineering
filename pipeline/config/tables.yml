@@ -1,0 +1,20 @@
+tables:
+  bronze:
+    customers: "bronze_customers"
+    products: "bronze_products"
+    orders: "bronze_orders"
+    order_items: "bronze_order_items"
+
+  silver:
+    customers: "silver_customers"
+    products: "silver_products"
+    orders: "silver_orders"
+    order_items: "silver_order_items"
+
+  gold:
+    dim_customers: "gold_dim_customers"
+    dim_products: "gold_dim_products"
+    fact_orders: "gold_fact_orders"
+    kpi_daily_revenue: "gold_kpi_daily_revenue"
+    kpi_customer_ltv: "gold_kpi_customer_ltv"
+    kpi_product_performance: "gold_kpi_product_performance"

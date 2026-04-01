@@ -1,0 +1,31 @@
+order_id,customer_id,order_date,status,shipping_address
+O001,C001,2024-01-10,completed,123 Main St New York NY
+O002,C002,2024-01-15,completed,45 Oxford Rd London UK
+O003,C003,2024-02-01,completed,78 MG Road Mumbai IN
+O004,C004,2024-02-14,completed,901 Pine Ave Chicago IL
+O005,C005,2024-02-28,shipped,12 Berliner Str Berlin DE
+O006,C001,2024-03-05,completed,123 Main St New York NY
+O007,C007,2024-03-12,completed,56 Gandhi Nagar Delhi IN
+O008,C008,2024-03-20,cancelled,89 Baker St London UK
+O009,C009,2024-04-02,completed,234 Elm St Houston TX
+O010,C010,2024-04-15,completed,67 Sakura Ave Tokyo JP
+O011,C002,2024-04-22,completed,45 Oxford Rd London UK
+O012,C011,2024-05-01,shipped,34 Munich Rd Berlin DE
+O013,C001,2024-05-10,completed,123 Main St New York NY
+O014,C013,2024-05-18,completed,90 Cochin Rd Kerala IN
+O015,C014,2024-06-01,pending,78 Camden Rd London UK
+O016,C015,2024-06-10,completed,456 Oak St Boston MA
+O017,C016,2024-06-20,completed,789 Maple Dr Seattle WA
+O018,C003,2024-07-01,completed,78 MG Road Mumbai IN
+O019,C017,2024-07-15,shipped,45 Beijing Rd Shanghai CN
+O020,C012,2024-07-22,completed,321 River St Portland OR
+O021,C004,2024-08-05,completed,901 Pine Ave Chicago IL
+O022,C018,2024-08-18,cancelled,22 Kings Rd London UK
+O023,C009,2024-09-01,completed,234 Elm St Houston TX
+O024,C007,2024-09-15,completed,56 Gandhi Nagar Delhi IN
+O025,C001,2024-10-01,completed,123 Main St New York NY
+O026,C999,2024-10-10,completed,Unknown Address
+O027,C998,2024-10-20,shipped,Unknown Address
+O003,C003,2024-02-01,completed,78 MG Road Mumbai IN
+O010,C010,2024-04-15,completed,67 Sakura Ave Tokyo JP
+O017,C016,2024-06-20,completed,789 Maple Dr Seattle WA
